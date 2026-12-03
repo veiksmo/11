@@ -23,7 +23,15 @@ Vilniaus "Veiksmo" gimnazijos III klasės informatikos pamokos medžiaga ir užd
 
 [04 Python. Sąrašai (list)](https://gamma.app/docs/1104-Sarasai-uba6dj9yrtu3oue)
 
-👉 [05 Python. Aibės (set)](https://gamma.app/docs/1105-Aibes-10y6jkloryzbery)
+[05 Python. Aibės (set)](https://gamma.app/docs/1105-Aibes-10y6jkloryzbery)
+
+👉 [06 Žodynas (dictionary)](https://gamma.app/docs/1109-Zodynas-krfltu9x3s1z4nc)
+
+[07 Nekeičiami sąrašai (tuple)](https://gamma.app/docs/1110-Tuple-nyyqblwjy7uukp0)
+
+[08 Klasės (class)](https://gamma.app/docs/1111-Class-f6hhljdiyaiq3te)
+
+[Kartojimas: Tekstinis duomenų srautas](https://github.com/veiksmo/11/blob/main/Tekstinis_duomenu_srautas/Tekstinis_duomenu_srautas.pdf)
 
 ## ✍️ Praktika ✍️
 [01.02 Kompiuterių tinklai. (DNS praktika)](https://github.com/kachialov/11/blob/main/01-Kompiuteriu_tinklai/DNS_ir_duomenu_tyrimas.docx)
