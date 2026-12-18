@@ -29,8 +29,9 @@ Vilniaus "Veiksmo" gimnazijos III klasės informatikos pamokos medžiaga ir užd
 
 [07 Nekeičiami sąrašai (tuple)](https://gamma.app/docs/1110-Tuple-nyyqblwjy7uukp0)
 
-[08 Klasės (class)](https://gamma.app/docs/1111-Class-f6hhljdiyaiq3te) 
-👉 [3 pamoka: Klasės ir objektai](https://github.com/veiksmo/11/blob/main/08_Klases/Klases_3_pamoka.pdf)
+👉 [08 Klasės (class)](https://gamma.app/docs/1111-Class-f6hhljdiyaiq3te) [CSV failas: ](https://github.com/veiksmo/11/blob/main/08_Klases/Praktika_3.30_(Begimas)/duomenys.csv) 
+
+[3 pamoka: Klasės ir objektai](https://github.com/veiksmo/11/blob/main/08_Klases/Klases_3_pamoka.pdf)
 
 [Kartojimas: Tekstinis duomenų srautas](https://github.com/veiksmo/11/blob/main/Tekstinis_duomenu_srautas/Tekstinis_duomenu_srautas.pdf)
 
